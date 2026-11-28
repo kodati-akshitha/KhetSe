@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e6f3d9"/><stop offset="1" stop-color="#b9d39a"/></linearGradient><linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#78b855"/><stop offset="1" stop-color="#286d3d"/></linearGradient></defs>
+  <rect width="640" height="420" fill="url(#bg)"/><ellipse cx="320" cy="348" rx="230" ry="27" fill="#335b36" opacity=".18"/>
+  <g fill="url(#leaf)" stroke="#286d3d" stroke-width="4"><path d="M313 325C164 267 171 126 237 102c38-14 82 35 76 92 14-99 94-135 128-101 55 56-15 183-128 232z"/><path d="M293 330C150 311 111 195 151 159c32-29 83 0 102 53-18-85 30-145 70-128 66 29 42 160-30 224z"/><path d="M333 331c124-44 152-155 108-186-34-24-80 14-91 67 6-84-50-134-86-110-58 39-12 165 69 229z"/></g>
+  <g fill="none" stroke="#bce291" stroke-width="5"><path d="M320 321L238 139M316 326L174 191M324 326L422 142"/></g>
+  <text x="320" y="395" text-anchor="middle" fill="#355b38" font-family="Arial,sans-serif" font-size="24">Fresh green spinach</text>
+</svg>

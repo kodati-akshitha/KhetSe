@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff5ce"/><stop offset="1" stop-color="#e7d59e"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#ffe76c"/><stop offset="1" stop-color="#e9b92e"/></linearGradient></defs>
+  <rect width="640" height="420" fill="url(#bg)"/><ellipse cx="320" cy="348" rx="230" ry="27" fill="#79563c" opacity=".18"/>
+  <g fill="url(#b)" stroke="#c99d26" stroke-width="5"><path d="M175 149q34 142 201 131 23-2 43-16-33 68-115 66-130-4-166-167z"/><path d="M231 120q43 133 194 111 20-3 38-15-30 67-104 70-123 4-171-152z"/><path d="M293 112q44 112 159 84 19-5 34-16-20 64-79 75-104 20-147-113z"/></g>
+  <g fill="#55452b"><path d="M170 146l-12-10 4 22 18-4zM419 261l13 6 1-17-16 3zM226 116l-11-10 5 21 17-5zM457 216l14 5-1-17-16 4zM289 108l-10-10 5 20 16-5zM477 184l14 5-1-17-16 4z"/></g>
+  <text x="320" y="395" text-anchor="middle" fill="#624833" font-family="Arial,sans-serif" font-size="24">Fresh farm bananas</text>
+</svg>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KhetSe | Farm Fresh Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="brand">
+            <svg width="52" height="52" viewBox="0 0 64 64" role="img" aria-label="KhetSe logo">
+                <rect width="64" height="64" rx="18" fill="#176B45"/>
+                <path d="M8 48 Q32 36 56 48" stroke="#F7C65B" stroke-width="3" fill="none" stroke-linecap="round"/>
+                <path d="M32 45 V25" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                <path d="M32 30 C15 30 13 17 14 12 C27 12 33 20 32 30Z" fill="#A8DDB3"/>
+                <path d="M32 25 C32 11 44 8 53 11 C53 24 43 30 32 25Z" fill="#F7C65B"/>
+                <path d="M19 43 Q32 36 45 43" stroke="#FFFFFF" stroke-width="2" fill="none"/>
+            </svg>
+            <div class="brand-name">
+                <h2>KhetSe<span>.</span></h2>
+                <small>From the field, straight to you</small>
+            </div>
+        </div>
+        <div class="header-right">
+            <div class="header-tagline">🌱 Growing Together</div>
+            <div id="who"></div>
+        </div>
+    </header>
+
+    <!-- MENU (filled by JavaScript after login) -->
+    <nav id="nav"></nav>
+
+    <!-- EVERY SCREEN IS DRAWN HERE BY JAVASCRIPT (home, register, login, shop ...) -->
+    <main id="app"></main>
+    <noscript>Please turn on JavaScript to use KhetSe.</noscript>
+
+    <div id="toast" role="status"></div>
+
+    <!-- Load order matters: api and core first, main last -->
+    <script src="/js/api.js"></script>
+    <script src="/js/core.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/customer.js"></script>
+    <script src="/js/farmer.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

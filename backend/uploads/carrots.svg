@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420">
+  <defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff0d9"/><stop offset="1" stop-color="#e9c997"/></linearGradient><linearGradient id="c"><stop stop-color="#ff9d37"/><stop offset="1" stop-color="#e65d1c"/></linearGradient></defs>
+  <rect width="640" height="420" fill="url(#bg)"/><ellipse cx="320" cy="348" rx="220" ry="24" fill="#79563c" opacity=".18"/>
+  <g fill="url(#c)" stroke="#d7521c" stroke-width="4"><path d="M167 164q34-30 70 0l-30 170q-4 23-16 0z"/><path d="M284 137q38-27 76 1l-33 201q-4 21-17 0z"/><path d="M414 167q34-25 67 0l-29 170q-4 22-16 0z"/></g>
+  <g fill="none" stroke="#f8bd58" stroke-width="5"><path d="M190 220l26 7M181 257l26 8M306 205l28 8M299 249l28 8M432 222l26 7M425 260l25 7"/></g>
+  <g fill="#43834b"><path d="M201 166q-28-63-4-89 33 33 24 82 22-66 59-66-1 48-58 85z"/><path d="M322 141q-25-57-4-81 29 30 22 74 19-59 52-59-1 43-51 76z"/><path d="M448 171q-24-54-4-76 28 28 22 69 18-56 49-56-1 41-48 72z"/></g>
+  <text x="320" y="395" text-anchor="middle" fill="#624833" font-family="Arial,sans-serif" font-size="24">Farm fresh carrots</text>
+</svg>
